@@ -208,48 +208,37 @@ Experiments with retrieval-augmented generation, local LLMs, vector databases, a
 ## 05 &nbsp; / &nbsp; Open-source activity
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Arunkumarvp&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Arunkumarvp&show_icons=true&theme=default&hide_border=true" width="48%" alt="GitHub profile statistics for public activity" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunkumarvp&layout=compact&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunkumarvp&layout=compact&theme=default&hide_border=true" width="48%" alt="Most-used languages detected in GitHub repositories" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Arunkumarvp&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF4FD8&currStreakLabel=BC8CFF" />
-  <img src="https://streak-stats.demolab.com/?user=Arunkumarvp&theme=default&hide_border=true" width="80%" alt="GitHub contribution streak statistics" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Arunkumarvp&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FF4FD8&area=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arunkumarvp&theme=github&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-</picture>
-
+<sub>PUBLIC GITHUB DATA &nbsp;·&nbsp; DYNAMIC ACTIVITY CARDS</sub>
 </div>
 
-<details>
-<summary><strong>Profile trophies</strong> &nbsp; / &nbsp; expand</summary>
-<br />
 <div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Arunkumarvp&theme=tokyonight&no-frame=true&no-bg=true&column=6" />
-  <img src="https://github-profile-trophy.vercel.app/?username=Arunkumarvp&theme=flat&no-frame=true&no-bg=true&column=6" width="100%" alt="GitHub profile trophies" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Arunkumarvp&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Arunkumarvp&theme=github" width="49%" alt="GitHub profile statistics for public activity" />
 </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Arunkumarvp&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Arunkumarvp&theme=github" width="49%" alt="Languages used across public repositories" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arunkumarvp&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arunkumarvp&theme=github" width="100%" alt="Public GitHub profile details and contribution activity" />
+</picture>
+
 </div>
-</details>
 
 <sub>Third-party cards reflect public GitHub data available to their services, may be rate-limited, and do not imply that private contributions are included.</sub>
 
 ## 06 &nbsp; / &nbsp; Contribution trail
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arunkumarvp/Arunkumarvp/output/github-contribution-grid-snake-dark.svg" />
+<sub>CONTRIBUTION GRID &nbsp;·&nbsp; GENERATED DAILY BY GITHUB ACTIONS</sub>
+</div>
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/Arunkumarvp/Arunkumarvp/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake traversing the GitHub contribution grid" />
-</picture>
 </div>
 
 The image is published to the `output` branch by [`.github/workflows/snake.yml`](.github/workflows/snake.yml). GitHub Actions must be enabled and permitted to write repository contents.
